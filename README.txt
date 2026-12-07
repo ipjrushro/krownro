@@ -1,7 +1,7 @@
-KROWN ROMANIA — STAFF LANDING PAGE (ENHANCED)
+KROWN ROMANIA — STAFF LANDING PAGE (VISUAL V3)
 
 Files:
-- public/index.html : animated homepage with layered visual effects and subtle 3D tilt
+- public/index.html : homepage with animated aurora background, floating light effects, color-shifting accents, redesigned header/footer, and subtle 3D tilt
 - public/assets/krown-logo.webp : supplied Krown logo (transparent)
 - wrangler.jsonc : Cloudflare Workers Static Assets configuration
 
