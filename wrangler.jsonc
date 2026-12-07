@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
+  "name": "staff-krownro",
+  "compatibility_date": "2026-12-07",
+  "assets": {
+    "directory": "./public"
+  }
+}
