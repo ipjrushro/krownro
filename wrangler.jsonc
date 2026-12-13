@@ -8,3 +8,15 @@
     "binding": "ASSETS"
   }
 }
+{
+  // ...
+  "vars": {
+    "DISCORD_CLIENT_ID": "1515659834954092576",
+    "DISCORD_GUILD_ID": "1581469667652935703",
+    "DISCORD_REDIRECT_URI": "https://zrn.neaguumarius2345.workers.dev/auth/callback",
+    "SITE_URL": "https://zrn.neaguumarius2345.workers.dev/",
+    "SUPABASE_ANON_KEY": "sb_publishable_QeBWamei-YxcpR8MsECqGw_CrzVLyZM",
+    "SUPABASE_URL": "https://etxhmoxjrnwbkbmsipxu.supabase.co"
+  },
+  // ...
+}
